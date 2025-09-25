@@ -1,0 +1,10 @@
+{
+  "resourceType": "Patient",
+  "name":[{
+    "use":"official",
+    "family":"Garcia",
+    "given":["Ana"]
+    }],
+  "gender":"female",
+  "birthDate":"1988-05-10"
+}
